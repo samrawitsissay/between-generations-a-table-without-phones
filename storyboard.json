@@ -1,0 +1,128 @@
+
+{
+  "project_title": "Between Generations: A Table Without Phones",
+  "version": "1.0",
+  "total_duration_seconds": 70,
+  "aspect_ratios": ["9:16", "16:9"],
+  "languages": ["am", "en"],
+  "subtitle_language": "en",
+  "visual_style": "cinematic, realistic, warm lighting, emotional storytelling, Ethiopian cultural atmosphere",
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_seconds": 7,
+      "title": "Childhood Memories",
+      "image_prompt": "A nostalgic cinematic scene of an Ethiopian young girl remembering her childhood at home, warm afternoon sunlight entering through a window, peaceful atmosphere, early 2000s feeling, realistic photography.",
+      "motion_prompt": "Slow cinematic camera push toward the young girl as she looks thoughtfully toward the window.",
+      "narration_en": "When I was growing up, life was different. Technology was not always in our hands.",
+      "narration_am": "በልጅነቴ ዘመን ሕይወት የተለየ ነበር። ቴክኖሎጂ ሁልጊዜ በእጃችን አልነበረም።",
+      "music_cue": "Soft nostalgic piano begins."
+    },
+    {
+      "id": "shot_02",
+      "duration_seconds": 7,
+      "title": "School Computers",
+      "image_prompt": "An Ethiopian school computer laboratory with students using desktop computers, a young girl working on a computer with a simple school assignment on the screen, nostalgic realistic cinematic photography.",
+      "motion_prompt": "Slow camera pan across the computer laboratory toward the student working.",
+      "narration_en": "I did not own a phone until I was fifteen. At school, I used computers to play games and complete assignments.",
+      "narration_am": "እስከ አሥራ አምስት ዓመቴ ድረስ የራሴ ስልክ አልነበረኝም። በትምህርት ቤት ኮምፒውተር ላይ ጌሞችን እጫወትና የትምህርት ሥራዎቼን እሠራ ነበር።",
+      "music_cue": "Gentle piano with subtle nostalgic ambience."
+    },
+    {
+      "id": "shot_03",
+      "duration_seconds": 7,
+      "title": "A Different Time",
+      "image_prompt": "Close-up of an old desktop computer displaying Microsoft Word, Excel and PowerPoint icons, a student studying in a modest school computer room, nostalgic cinematic atmosphere.",
+      "motion_prompt": "Slow camera movement across the computer screen and keyboard.",
+      "narration_en": "Word, Excel, and PowerPoint were part of my learning. Internet access was limited.",
+      "narration_am": "Word፣ Excel እና PowerPoint የመማሪያ መሣሪያዎቼ ነበሩ። የኢንተርኔት አገልግሎትም ውስን ነበር።",
+      "music_cue": "Nostalgic piano continues softly."
+    },
+    {
+      "id": "shot_04",
+      "duration_seconds": 7,
+      "title": "The World Changes",
+      "image_prompt": "An Ethiopian young woman in a modern city looking at her smartphone, people walking in the background, modern connected world, cinematic realistic photography.",
+      "motion_prompt": "Camera slowly pulls back to reveal the busy modern environment.",
+      "narration_en": "But as I grew older, everything changed. Smartphones became part of almost every moment.",
+      "narration_am": "እያደግሁ ስሄድ ግን ሁሉም ነገር ተለወጠ። ስማርት ስልኮች የዕለት ተዕለት ሕይወታችን ክፍል ሆኑ።",
+      "music_cue": "Music gradually becomes more modern and rhythmic."
+    },
+    {
+      "id": "shot_05",
+      "duration_seconds": 7,
+      "title": "The Age of AI",
+      "image_prompt": "An Ethiopian young woman working on a laptop with subtle artificial intelligence visual elements, digital learning, creativity and productivity, elegant modern workspace, realistic cinematic lighting.",
+      "motion_prompt": "Slow camera push toward the laptop as the woman works confidently.",
+      "narration_en": "Today, artificial intelligence helps us learn, create, solve problems, and work in ways we never imagined.",
+      "narration_am": "ዛሬ ሰው ሠራሽ አስተውሎት እንድንማር፣ እንድንፈጥር፣ ችግሮችን እንድንፈታና እንድንሠራ ይረዳናል።",
+      "music_cue": "Hopeful modern instrumental builds."
+    },
+    {
+      "id": "shot_06",
+      "duration_seconds": 7,
+      "title": "The Distraction",
+      "image_prompt": "A young Ethiopian woman studying at a desk while distracted by notifications on her smartphone, open notebook and laptop nearby, cinematic realistic photography.",
+      "motion_prompt": "Focus shifts from the study materials to the glowing smartphone screen.",
+      "narration_en": "Yet sometimes, the same technology that helps us can distract us from our goals.",
+      "narration_am": "ነገር ግን አንዳንድ ጊዜ የሚረዳን ያው ቴክኖሎጂ ከግቦቻችን ሊያዘናጋን ይችላል።",
+      "music_cue": "Music becomes quieter and more reflective."
+    },
+    {
+      "id": "shot_07",
+      "duration_seconds": 7,
+      "title": "Parents' Advice",
+      "image_prompt": "A warm cinematic scene of Ethiopian parents talking with their young adult daughter at home, loving but serious expressions, natural family environment, realistic photography.",
+      "motion_prompt": "Gentle camera push toward the family during their conversation.",
+      "narration_en": "My parents always remind me: Your phone brings you down. Focus on your work.",
+      "narration_am": "ወላጆቼ ሁልጊዜ ያስታውሱኛል፦ ስልክሽ ወደ ኋላ ይጎትትሻል። በሥራሽ ላይ አተኩሪ።",
+      "music_cue": "Warm emotional piano returns."
+    },
+    {
+      "id": "shot_08",
+      "duration_seconds": 7,
+      "title": "Family Tradition",
+      "image_prompt": "An Ethiopian family sitting together around a traditional dinner table, delicious Ethiopian food, phones placed away from the table, warm home lighting, authentic family atmosphere, cinematic realistic photography.",
+      "motion_prompt": "Slow camera pan across the dinner table and the family members.",
+      "narration_en": "One tradition I want us to preserve is simple: when we eat together, we put our phones away.",
+      "narration_am": "ልናስጠብቀው የምፈልገው አንድ ባህል ቀላል ነው፦ አብረን ስንመገብ ስልኮቻችንን እናስቀምጣለን።",
+      "music_cue": "Gentle warm instrumental with subtle traditional Ethiopian-inspired textures."
+    },
+    {
+      "id": "shot_09",
+      "duration_seconds": 7,
+      "title": "Real Communication",
+      "image_prompt": "Close cinematic view of an Ethiopian family sharing a meal, smiling, listening, asking questions and enjoying conversation, no phones in anyone's hands, warm golden lighting.",
+      "motion_prompt": "Gentle camera movement between family members as they smile and communicate.",
+      "narration_en": "We talk, listen, ask questions, and share our lives. Those moments matter.",
+      "narration_am": "እንወያያለን፣ እንሰማለን፣ ጥያቄዎችን እንጠይቃለን፣ ሕይወታችንንም እንካፈላለን። እነዚህ ጊዜያት ዋጋ አላቸው።",
+      "music_cue": "Music becomes uplifting and warm."
+    },
+    {
+      "id": "shot_10",
+      "duration_seconds": 7,
+      "title": "Final Message",
+      "image_prompt": "An Ethiopian young woman standing confidently in warm sunrise light, looking toward a hopeful future, subtle modern city background, cinematic inspirational photography.",
+      "motion_prompt": "Slow camera pull back as the scene fades into a clean dark background for the final title.",
+      "narration_en": "Let's embrace the future and use AI wisely, without losing the people and values that make us human.",
+      "narration_am": "ወደፊትን እንቀበል፣ ሰው ሠራሽ አስተውሎትንም በጥበብ እንጠቀም። ግን ሰው የሚያደርጉንን ሰዎችና እሴቶች አንርሳ።",
+      "music_cue": "Emotional uplifting ending, then gentle fade out."
+    }
+  ],
+  "audio": {
+    "narration_tracks": [
+      "assets/audio/narration_amharic.wav",
+      "assets/audio/narration_english.wav"
+    ],
+    "music_file": "assets/audio/music.wav",
+    "duck_music_under_narration": true
+  },
+  "outputs": {
+    "vertical": "outputs/final_vertical.mp4",
+    "horizontal": "outputs/final_horizontal.mp4"
+  },
+  "end_card": {
+    "duration_seconds": 3,
+    "text": "Created with AI assistance. Story and creative direction by the filmmaker."
+  }
+}

@@ -1,0 +1,8 @@
+{"timestamp": "2026-11-26T16:34:29.524543+00:00", "operation": "text_to_speech", "model": "gemini-3.8-flash-tts", "language": "English", "voice": "Kore", "latency_seconds": 19.3, "cost_usd": null, "output": "assets\\audio\\narration_english.wav"}
+{"timestamp": "2026-11-26T16:34:52.664694+00:00", "operation": "text_to_speech", "model": "gemini-3.8-flash-tts", "language": "Amharic", "voice": "Kore", "latency_seconds": 23.13, "cost_usd": null, "output": "assets\\audio\\narration_amharic.wav"}
+{"output":"assets/images/","status":"completed","timestamp":"2026-11-26T19:19:45.8752714Z","count":10,"operation":"image_generation","tool":"Gemini Nano Banana"}
+{"output":"assets/audio/original_score.wav","operation":"music_generation","timestamp":"2026-11-26T19:19:45.8752714Z","status":"completed","tool":"ACE-Step"}
+{"output":"outputs/scenes/","status":"completed","timestamp":"2026-11-26T19:19:45.8752714Z","count":10,"operation":"scene_animation","tool":"FFmpeg Ken Burns"}
+{"outputs":["outputs/subtitles_english_synced.srt","outputs/subtitles_amharic_english.srt"],"operation":"subtitle_generation","timestamp":"2026-11-26T19:19:45.8752714Z","status":"completed_with_amharic_timing_limitation","tool":"Faster-Whisper and Python"}
+{"outputs":["outputs/between_generations_english_complete.mp4","outputs/between_generations_amharic_complete.mp4"],"operation":"film_assembly","timestamp":"2026-11-26T19:19:45.8752714Z","status":"completed","tool":"FFmpeg"}
+{"outputs":["outputs/between_generations_english_vertical.mp4","outputs/between_generations_amharic_vertical.mp4"],"operation":"format_export","timestamp":"2026-11-26T19:19:45.8752714Z","status":"completed","tool":"FFmpeg"}
